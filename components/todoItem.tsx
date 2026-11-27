@@ -1,10 +1,7 @@
 import { Pressable, StyleSheet, Text } from 'react-native';
+import { TodoItemData } from "../hooks/useTodos";
 
-export type TodoItemData = {
-  id: string;
-  title: string;
-  done: boolean;
-};
+
 
 type TodoItemProps = {
   item: TodoItemData;
